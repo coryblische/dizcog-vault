@@ -1,8 +1,26 @@
 {
-  "treasuryGp": 396.73333333333335,
-  "week": 2,
+  "treasuryGp": 107.60000000000002,
+  "week": 3,
   "startupPaid": true,
   "history": [
+    {
+      "kind": "week",
+      "id": "week-3",
+      "week": 3,
+      "roll": 1,
+      "outcome": {
+        "roll": 1,
+        "name": "Disaster",
+        "description": "Cave-in, losses",
+        "profitGp": null,
+        "isSpecial": false,
+        "tone": "disaster"
+      },
+      "grossProfitGp": -200,
+      "operatingCostGp": 89.13333333333333,
+      "netProfitGp": -289.1333333333333,
+      "detail": "Cave-in! Equipment damage & rescue costs: 200 gp lost"
+    },
     {
       "kind": "week",
       "id": "week-2",
@@ -106,5 +124,5 @@
       "amountGp": 7
     }
   ],
-  "savedAt": "2026-09-17T04:05:55.445Z"
+  "savedAt": "2026-12-03T17:20:55.939Z"
 }
